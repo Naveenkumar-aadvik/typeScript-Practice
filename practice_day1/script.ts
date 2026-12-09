@@ -518,3 +518,5 @@ let result = employees.filter(function(employee){
 })
 
 // console.log(result?.name)
+
+console.log("learning Git and GitHub")
